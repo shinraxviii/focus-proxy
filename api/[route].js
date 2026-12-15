@@ -5,7 +5,6 @@
 // /api/<name> to lib/<name>.js, so the URLs are unchanged and adding an
 // endpoint means adding it to ROUTES below, not a new file in api/.
 
-import arenaMeta from '../lib/arena-meta.js';
 import books from '../lib/books.js';
 import cfb from '../lib/cfb.js';
 import claude from '../lib/claude.js';
@@ -19,13 +18,11 @@ import news from '../lib/news.js';
 import reddit from '../lib/reddit.js';
 import sanderson from '../lib/sanderson.js';
 import sorcery from '../lib/sorcery.js';
-import standardMeta from '../lib/standard-meta.js';
 import stocks from '../lib/stocks.js';
 import tmdb from '../lib/tmdb.js';
 import wow from '../lib/wow.js';
 
 const ROUTES = {
-  'arena-meta': arenaMeta,
   books,
   cfb,
   claude,
@@ -39,7 +36,6 @@ const ROUTES = {
   reddit,
   sanderson,
   sorcery,
-  'standard-meta': standardMeta,
   stocks,
   tmdb,
   wow,
